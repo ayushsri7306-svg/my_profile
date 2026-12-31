@@ -1,0 +1,31 @@
+:root { color-scheme: dark; --bg:#090e1c; --panel:#141d32; --text:#eef2ff; --muted:#a8b4ce; --accent:#a78bfa; --blue:#38bdf8; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; min-height:100vh; font-family: 'Segoe UI', Arial, sans-serif; color:var(--text); background:radial-gradient(circle at 15% 15%,#252054 0,transparent 38%),radial-gradient(circle at 85% 80%,#102f4a 0,transparent 40%),var(--bg); line-height:1.7; }
+.container { width:min(850px,calc(100% - 36px)); margin:0 auto; padding:32px 0 70px; }
+nav { display:flex; justify-content:flex-end; margin-bottom:42px; }
+a { color:var(--blue); text-decoration:none; transition:transform .2s,color .2s,background .2s,border-color .2s; }
+a:hover { color:#fff; }
+nav a { border:1px solid #4b5673; padding:9px 20px; border-radius:999px; }
+nav a:hover { border-color:var(--accent); background:#ffffff12; }
+header { text-align:center; margin-bottom:34px; }
+h1 { font-size:clamp(2.5rem,7vw,4.2rem); margin:0; letter-spacing:-.05em; background:linear-gradient(100deg,#fff,#a78bfa,#38bdf8); background-clip:text; -webkit-background-clip:text; color:transparent; }
+.subtitle { color:var(--muted); margin:0; }
+.card { background:rgba(20,29,50,.82); border:1px solid #ffffff1c; border-radius:24px; padding:clamp(24px,5vw,38px); margin:22px 0; box-shadow:0 16px 42px #00000036; }
+h2 { font-size:1.45rem; margin:0 0 14px; color:#d4c5ff; }
+p { color:var(--muted); margin:10px 0; }
+.photo-card { text-align:center; }
+.profile-photo { display:block; width:190px; height:190px; max-width:100%; object-fit:cover; border-radius:50%; border:5px solid var(--accent); margin:22px auto 6px; box-shadow:0 0 32px #a78bfa55; }
+.social-links { display:flex; flex-wrap:wrap; gap:14px; margin-top:20px; }
+.social-links a { display:inline-flex; justify-content:center; align-items:center; min-width:145px; padding:11px 22px; border-radius:12px; background:linear-gradient(135deg,#7454d8,#3469b8); color:white; font-weight:600; }
+.social-links a:hover { transform:translateY(-3px); background:linear-gradient(135deg,#8e6df1,#238ec6); }
+a:focus-visible { outline:3px solid #fff; outline-offset:4px; }
+@media(max-width:520px) { .container { padding-top:20px; } nav { margin-bottom:26px; } .social-links { flex-direction:column; } .social-links a { width:100%; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
+/* About Me page */
+.interest-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:18px; }
+.interest-item { display:flex; align-items:center; gap:14px; padding:18px; border:1px solid #ffffff22; background:#ffffff08; border-radius:16px; transition:transform .2s,border-color .2s; }
+.interest-item span { font-size:1.6rem; }
+.interest-item strong { font-size:1rem; }
+.interest-item:hover { transform:translateY(-3px); border-color:var(--accent); }
+@media(max-width:480px) { .interest-grid { grid-template-columns:1fr; } }
